@@ -1,3 +1,5 @@
 ![tablero](https://github.com/user-attachments/assets/a415dd9c-2462-4e93-a602-24dc0ca78426)
 ![filtros](https://github.com/user-attachments/assets/2a613741-c718-4b29-8f04-5611c78e4c2b)
 ![portada](https://github.com/user-attachments/assets/97ce0e4d-40a4-44ba-8340-efe4931df577)
+![PANEL DE FILTROS AZUL](https://github.com/user-attachments/assets/60243a9d-a2f8-4019-9371-9e5bfc3ad83c)
+![TABLERO PRINCIPAL](https://github.com/user-attachments/assets/7bd23e7d-37c8-461e-baac-86f7637b1657)
